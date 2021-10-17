@@ -1,22 +1,28 @@
-### Admin Stuff
+## Systems
 
-google analytics:
+google analytics: https://stackoverflow.com/questions/58830752/gtag-js-user-id-config-vs-set
 
-https://stackoverflow.com/questions/58830752/gtag-js-user-id-config-vs-set
+user groups: https://community.rstudio.com/t/get-authorization-group-for-shiny-app-user-on-rstudio-connect/48660
+
+bookmarking: https://mastering-shiny.org/action-bookmark.html
+
+testing: https://blog.rstudio.com/2018/10/18/shinytest-automated-testing-for-shiny-apps/
+
+<br/>
+
+## Data Related
+
+list files: 
+
+https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/list.files
 
 ***
 
-user group:
+dates and times: 
 
-https://community.rstudio.com/t/get-authorization-group-for-shiny-app-user-on-rstudio-connect/48660
+https://r4ds.had.co.nz/dates-and-times.html
 
 ***
-
-### Data Loading
-
-list files: https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/list.files
-
-
 
 parent-child row:
 
@@ -32,6 +38,54 @@ https://rstudio.github.io/DT/002-rowdetails.html
 
 ***
 
+editable DT:
+
+https://stackoverflow.com/questions/57581690/combining-editable-dt-with-add-row-functionality
+
+***
+
+point dodge: 
+
+https://stackoverflow.com/questions/52338137/vertical-equivalent-of-position-dodge-for-geom-point-on-categorical-scale
+
+***
+
+dropdown button: 
+
+https://dreamrs.github.io/shinyWidgets/reference/dropdown.html
+
+<br/>
+
+## Plot related
+
+heatmap: 
+
+https://jokergoo.github.io/ComplexHeatmap-reference/book/
+
+***
+
+tooltips: 
+
+https://5c75db4c3ace1e00093973d3--plotly-book.netlify.app/controlling-tooltips.html#tooltip-text-ggplotly
+
+***
+
+plotly issues:
+
+https://stackoverflow.com/questions/49133395/strange-formatting-of-legend-in-ggplotly-in-r
+
+https://stackoverflow.com/questions/59384208/set-the-legend-of-a-ggplotly-plot-to-have-only-the-color-and-not-the-shape-ind
+
+***
+
+spiral plots:
+
+https://jokergoo.github.io/spiralize_vignettes/examples.html#github-commits
+
+<br/>
+
+## Other
+
 linking tabs:
 
 https://community.rstudio.com/t/link-tabs-in-navbarpage/7092
@@ -44,38 +98,8 @@ https://github.com/rstudio/shiny/issues/772#issuecomment-112919149
 
 ***
 
-testing:
-
-https://blog.rstudio.com/2018/10/18/shinytest-automated-testing-for-shiny-apps/
-
-
-
-
-
-plotly issues:
-
-https://stackoverflow.com/questions/49133395/strange-formatting-of-legend-in-ggplotly-in-r
-
-https://stackoverflow.com/questions/59384208/set-the-legend-of-a-ggplotly-plot-to-have-only-the-color-and-not-the-shape-ind
-
 req (in server): https://shiny.rstudio.com/articles/req.html
 
+***
 
-
-heatmap: https://jokergoo.github.io/ComplexHeatmap-reference/book/
-
-dates and times: https://r4ds.had.co.nz/dates-and-times.html
-
-bookmarking: https://mastering-shiny.org/action-bookmark.html
-
-tooltips: https://5c75db4c3ace1e00093973d3--plotly-book.netlify.app/controlling-tooltips.html#tooltip-text-ggplotly
-
-edit DT: https://stackoverflow.com/questions/57581690/combining-editable-dt-with-add-row-functionality
-
-point dodge: https://stackoverflow.com/questions/52338137/vertical-equivalent-of-# # ### * 1. position-dodge-for-geom-point-on-categorical-scale
-
-dropdown button: https://dreamrs.github.io/shinyWidgets/reference/dropdown.html
-
-other:
-https://jokergoo.github.io/spiralize_vignettes/examples.html#github-commits
-https://ericrayanderson.github.io/shinymaterial/
+shiny material: https://ericrayanderson.github.io/shinymaterial/
