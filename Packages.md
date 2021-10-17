@@ -20,7 +20,7 @@ rdrop2 repo: https://github.com/karthik/rdrop2
 ## Data and Graphics
 
 DT
-<br/>
+
 https://rstudio.github.io/DT/shiny.html
 
 https://rstudio.github.io/DT/010-style.html
