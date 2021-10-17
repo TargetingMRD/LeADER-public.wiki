@@ -1,6 +1,3 @@
-Here are useful links to some R packages that we use in LeADER.
-
-
 shiny: https://shiny.rstudio.com/
 
 shinyapps.io: https://www.shinyapps.io/
