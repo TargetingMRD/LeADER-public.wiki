@@ -16,6 +16,14 @@ renv: https://rstudio.github.io/renv/articles/renv.html
 
 rdrop2 repo: https://github.com/karthik/rdrop2
 
+RNeo4j repo: https://github.com/nicolewhite/RNeo4j
+
+neo4r: https://neo4j-rstats.github.io/user-guide/intro.html
+
+neo4r repo: https://github.com/neo4j-rstats/neo4r
+
+neo2R repo: https://github.com/patzaw/neo2R
+
 
 ## Data and Graphics
 
