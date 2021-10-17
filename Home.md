@@ -4,4 +4,4 @@ For the previous ProXe app that contains legacy data: https://proxe.shinyapps.io
 
 For links of packages used in LeADER: https://github.com/TargetingMRD/LeADER-public/wiki/Packages
 
-For features and other issues in LeADER: https://github.com/TargetingMRD/LeADER-public/wiki/Features-and-Issues
+For links of features and other issues in LeADER: https://github.com/TargetingMRD/LeADER-public/wiki/Features-and-Issues
