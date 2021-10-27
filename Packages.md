@@ -75,6 +75,17 @@ documentation: https://cran.r-project.org/web/packages/timevis/vignettes/timevis
 
 ***
 
-vistime (timeline) (pacakge not used):
+vistime (timeline) (pacakge in testing):
 
 https://cran.r-project.org/web/packages/vistime/vignettes/vistime-vignette.html
+
+***
+
+googleVis (package in testing):
+
+https://cran.r-project.org/web/packages/googleVis/vignettes/googleVis_examples.html
+
+https://developers.google.com/chart/interactive/docs/gallery/timeline
+
+Documentation: https://cran.r-project.org/web/packages/googleVis/googleVis.pdf
+
