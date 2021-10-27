@@ -103,3 +103,10 @@ req (in server): https://shiny.rstudio.com/articles/req.html
 ***
 
 shiny material: https://ericrayanderson.github.io/shinymaterial/
+
+***
+
+https://shiny.rstudio.com/articles/packaging-javascript.html
+
+https://rdrr.io/cran/shinyjs/man/html.html
+
