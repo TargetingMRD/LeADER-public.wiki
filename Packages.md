@@ -65,6 +65,12 @@ timevis (timeline):
 
 https://cran.r-project.org/web/packages/timevis/timevis.pdf
 
+https://rdrr.io/cran/timevis/man/timevis.html
+
+https://visjs.github.io/vis-timeline/docs/timeline/#Overview
+
+
+
 documentation: https://cran.r-project.org/web/packages/timevis/vignettes/timevis.html
 
 ***
