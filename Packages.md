@@ -75,13 +75,13 @@ documentation: https://cran.r-project.org/web/packages/timevis/vignettes/timevis
 
 ***
 
-vistime (timeline) (pacakge in testing):
+vistime (timeline):
 
 https://cran.r-project.org/web/packages/vistime/vignettes/vistime-vignette.html
 
 ***
 
-googleVis (package in testing):
+googleVis (package tested but not used):
 
 https://cran.r-project.org/web/packages/googleVis/vignettes/googleVis_examples.html
 
